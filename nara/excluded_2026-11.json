@@ -7,8 +7,8 @@
   "excluded_count": 5,
   "excluded_keys": [
     "20261109|お問い合わせ|Direct|(direct)|/inquiries/new|Singapore",
-    "20261112|イベント申込|Organic Social|META|/applicants/complete?ad=false&email=Hw6h35K1KxN1WoL9vTwiFbi8vxnx6fLdOnsNPg%3D%3D--MseGufqTQEcXhXSV--em5Hjwv2U6lrYgRgD6c07g%3D%3D&event_id=9287|Shibuya",
-    "20261113|イベント申込|Organic Social|META|/applicants/complete?ad=false&email=HBw41thRal2xhtxEH19oKsvFl20QnUnHudc%3D--SKU%2FsAIkMC0j7zO8--sRZlIF0SkCCvkbKwwpFdAA%3D%3D&event_id=9287|Higashimatsuyama#2",
+    "20261112|イベント申込|Organic Social|META|/applicants/complete|Shibuya",
+    "20261113|イベント申込|Organic Social|META|/applicants/complete|Higashimatsuyama#2",
     "20261118|お問い合わせ|Direct|(direct)|/inquiries/new|Minato City",
     "20261119|お問い合わせ|Direct|(direct)|/|Osaka"
   ],
